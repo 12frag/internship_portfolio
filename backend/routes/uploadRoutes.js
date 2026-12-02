@@ -32,4 +32,3 @@ router.post('/profile-photo', upload.single('photo'), (req, res) => {
 });
 
 module.exports = router;
-

@@ -7,4 +7,3 @@ router.get('/', getPortfolio);
 router.post('/seed', seedPortfolio);
 
 module.exports = router;
-

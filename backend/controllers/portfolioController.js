@@ -99,4 +99,3 @@ const seedPortfolio = async (req, res, next) => {
 };
 
 module.exports = { getPortfolio, seedPortfolio };
-

@@ -66,4 +66,3 @@ EMAIL_USER=your-email@gmail.com
 EMAIL_PASS=your-app-password
 RECEIVER_EMAIL=your-email@gmail.com
 ```
-

@@ -41,4 +41,3 @@ const createContact = async (req, res, next) => {
 };
 
 module.exports = { createContact };
-

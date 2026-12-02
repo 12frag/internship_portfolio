@@ -33,4 +33,3 @@ const sendEmail = async ({ name, email, subject, message }) => {
 };
 
 module.exports = sendEmail;
-
