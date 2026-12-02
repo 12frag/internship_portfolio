@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Utkarsh Bhati | Full-Stack & ML Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="#home" class="brand"><span>UB</span> Utkarsh<b>.</b></a>
+    <button class="menu" id="menuBtn">☰</button>
+    <nav id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+      <a class="resume" href="#">Download Resume ⬇</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-left">
+        <p class="status"><span></span> Full-Stack Developer | MERN Stack | ML Enthusiast</p>
+        <h1>Hi, I’m <em id="heroName">Utkarsh</em></h1>
+        <h2 id="heroTitle">Full-Stack Developer | ML Enthusiast</h2>
+        <p class="hero-text" id="heroBio">I build responsive full-stack web applications and machine learning projects that solve real problems.</p>
+        <div class="cta-row">
+          <a href="#projects" class="btn primary">View My Work →</a>
+          <a href="#contact" class="btn ghost">✉ Contact Me</a>
+          <a href="#contact" class="btn link">Hire Me</a>
+        </div>
+        <div class="quick-info">
+          <div>📞 <span><b>Phone</b> <span id="quickPhone">+91 98114 68868</span></span></div>
+          <div>✉ <span><b>Email</b> <span id="quickEmail">utkarshbhati05@gmail.com</span></span></div>
+          <div>📍 <span><b>Location</b> <span id="quickLocation">New Delhi, India</span></span></div>
+          <div>💻 <span><b>GitHub</b> utkarshbhati05</span></div>
+        </div>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-img-wrap">
+          <div class="profile-img"><img id="profilePhoto" src="assets/profile.svg" alt="Utkarsh Bhati profile" /></div>
+          <label class="upload-btn">
+            📷 Change Photo
+            <input type="file" id="photoInput" accept="image/*" />
+          </label>
+          <p class="upload-note" id="photoStatus">Photo preview saves in this browser.</p>
+        </div>
+        <h3 id="profileName">Utkarsh</h3>
+        <p>Full-Stack Developer</p>
+        <small>MERN Stack Developer • ML Enthusiast</small>
+        <div class="profile-data">
+          <span>📍 India</span>
+          <span>✉ utkarshbhati05@gmail.com</span>
+        </div>
+        <div class="tech-icons"><span>MongoDB</span><span>Express</span><span>React</span><span>Node</span><span>ML</span></div>
+      </div>
+    </section>
+
+    <section class="stats section-sm">
+      <div><b>12+</b><span>Projects Completed</span></div><div><b>2+</b><span>Years Learning</span></div><div><b>5+</b><span>Team Projects</span></div><div><b>1+</b><span>Internship</span></div><div><b>10+</b><span>Technologies</span></div><div><b>100%</b><span>Dedication</span></div>
+    </section>
+
+    <section id="about" class="section about-grid">
+      <div class="panel">
+        <p class="eyebrow">ABOUT ME</p><h2>Get To Know <em>Me</em></h2>
+        <p>I am a passionate Full-Stack Developer and ML enthusiast focused on building practical, clean and responsive projects. My portfolio includes AI/ML projects, games, utility apps, backend APIs and student-focused web systems.</p>
+        <ul class="check-list"><li>Full-stack web development</li><li>Machine learning and AI mini projects</li><li>Clean UI and responsive design</li><li>Team collaboration and project delivery</li></ul>
+      </div>
+      <div class="panel info-card">
+        <h3>Personal Details</h3>
+        <p><b>Name:</b> Utkarsh Bhati</p><p><b>Email:</b> utkarshbhati05@gmail.com</p><p><b>Phone:</b> +91 98114 68868</p><p><b>Location:</b> New Delhi, India</p>
+        <a href="#contact" class="btn primary full">Connect With Me</a>
+      </div>
+    </section>
+
+    <section id="experience" class="section experience-grid">
+      <div class="panel">
+        <p class="eyebrow">EXPERIENCE</p><h2>Internship & Collaboration</h2>
+        <div class="timeline">
+          <div><h3>Web Development Intern</h3><p><b>CodeClause / Internship Work</b></p><ul><li>Developed responsive pages using HTML, CSS and JavaScript.</li><li>Worked on UI improvements, bug fixes and project delivery.</li></ul></div>
+          <div><h3>Team Projects</h3><p><b>Student Recommendation System & Planner</b></p><ul><li>Built academic, career, community and planner modules.</li><li>Worked with frontend, Firebase, dashboard logic and project flow.</li></ul></div>
+        </div>
+      </div>
+      <div class="panel">
+        <p class="eyebrow">TOOLS</p><h2>Tech Stack</h2>
+        <div class="stack-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Python</span><span>CNN</span><span>GAN</span><span>ML</span><span>GitHub</span></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section"><p class="eyebrow center">SKILLS</p><h2 class="section-title">Technical Skills</h2><div class="skills-grid" id="skillsGrid"></div></section>
+
+    <section id="projects" class="section">
+      <p class="eyebrow center">PROJECTS</p><h2 class="section-title">Featured Work</h2>
+      <div class="project-layout">
+        <div class="panel big-projects"><div class="panel-head"><h3>Featured Projects</h3><a href="#allProjects">View All</a></div><div id="featuredProjects"></div></div>
+        <div class="panel more-projects" id="allProjects"><div class="panel-head"><h3>More Projects</h3></div><div id="moreProjects"></div></div>
+      </div>
+    </section>
+
+    <section id="education" class="section panel edu"><p class="eyebrow center">EDUCATION</p><h2 class="section-title">Learning Journey</h2><p>Computer Science student focused on full-stack engineering, machine learning, web development and real-world project building.</p></section>
+
+    <section id="contact" class="section contact panel">
+      <div><p class="eyebrow">CONTACT</p><h2>Let’s Connect</h2><p>Have a project, internship, team collaboration or opportunity? Send me a message.</p></div>
+      <form id="contactForm"><input name="name" placeholder="Your Name" required /><input name="email" type="email" placeholder="Your Email" required /><input name="subject" placeholder="Subject" required /><textarea name="message" placeholder="Your Message" required></textarea><button class="btn primary" type="submit">Send Message</button><p id="formStatus"></p></form>
+    </section>
+  </main>T
+  <footer>© 2026 Utkarsh. Built with passion, MERN stack and clean UI.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
